@@ -7,14 +7,15 @@ int main(){
   bool previous_char_was_blank= false;
   while((c= getchar()) != EOF){
     if (c == ' '){
-      if (previous_char_was_blank){
-        c= ' ';
-      }
-    else {
+      if (!previous_char_was_blank){
+        putchar(c);
         previous_char_was_blank= true;
       }
     }
-    putchar(c);
+    else {
+        putchar(c);
+        previous_char_was_blank= false;
+      }
   }
   return 0;
 }
