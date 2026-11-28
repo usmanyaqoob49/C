@@ -3,11 +3,10 @@
 int power(int m, int n);
 
 int main(){
-  for (i= 0; i< 10; ++i){
-    printf("%d %d %d", i, power(2, i), power(-, i))
+  for (int i= 0; i< 10; ++i){
+    printf("i:%d Power(2,i): %d Power(-3,i): %d \n", i, power(2, i), power(-3, i));
   }
-
-  return 0;
+    return 0;
 }
 
 int power(int base, int n){
